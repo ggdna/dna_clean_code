@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- Test guide for TypeScript: run `pnpm test` and `pnpm run lint` before a commit and keep lint out of the `test` script
+
 ## 0.6.0 - 2026-11-26
 
 ## 0.5.1 - 2026-11-26
