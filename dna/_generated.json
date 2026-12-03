@@ -5,7 +5,7 @@
       "name": "base",
       "package": "helix",
       "ecosystem": null,
-      "resolvedVersion": "1.18.0",
+      "resolvedVersion": "1.19.0",
       "via": null,
       "hash": "0x6883da335b415f9d"
     },
@@ -15,7 +15,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0x4b0a9c8a68fd4549"
+      "hash": "0xdc7a51cc34ac59ea"
     }
   ],
   "claude": {
@@ -23,7 +23,7 @@
     "claudeMdFromDna": false,
     "blockHash": null
   },
-  "baseVersion": "1.18.0",
+  "baseVersion": "1.19.0",
   "baseHash": "0x6883da335b415f9d",
   "configHash": "0x69fa3f12ea0b281a",
   "gitignoreHash": "0x1b0ee74d5e941279",
@@ -82,7 +82,7 @@
     },
     {
       "path": "doc/de/guides/test-guide-typescript.md",
-      "hash": "0xf6d0a57b4c6e6032"
+      "hash": "0x0b52dfdd472102e8"
     },
     {
       "path": "doc/de/guides/test-guide.md",
@@ -118,7 +118,7 @@
     },
     {
       "path": "doc/en/guides/test-guide-typescript.md",
-      "hash": "0xe1f8e82c74052ca6"
+      "hash": "0xe8102a930f18e946"
     },
     {
       "path": "doc/en/guides/test-guide.md",
@@ -154,7 +154,7 @@
     },
     {
       "path": "doc/fa/guides/test-guide-typescript.md",
-      "hash": "0x1925f2b905f75250"
+      "hash": "0x5ca1d86d25eceffa"
     },
     {
       "path": "doc/fa/guides/test-guide.md",
