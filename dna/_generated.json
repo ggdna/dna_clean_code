@@ -5,7 +5,7 @@
       "name": "base",
       "package": "helix",
       "ecosystem": null,
-      "resolvedVersion": "1.19.0",
+      "resolvedVersion": "1.18.0",
       "via": null,
       "hash": "0x6883da335b415f9d"
     },
@@ -15,7 +15,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0xdc7a51cc34ac59ea"
+      "hash": "0xa886a4438c1ed24e"
     }
   ],
   "claude": {
@@ -23,7 +23,7 @@
     "claudeMdFromDna": false,
     "blockHash": null
   },
-  "baseVersion": "1.19.0",
+  "baseVersion": "1.18.0",
   "baseHash": "0x6883da335b415f9d",
   "configHash": "0x69fa3f12ea0b281a",
   "gitignoreHash": "0x1b0ee74d5e941279",
@@ -34,7 +34,7 @@
     },
     {
       "path": ".claude/skills/gg-review-architecture/SKILL.md",
-      "hash": "0x48b68dee65cc4401"
+      "hash": "0x9d7b2968e0259d6c"
     },
     {
       "path": ".claude/skills/review-heavy/SKILL.md",
@@ -50,7 +50,7 @@
     },
     {
       "path": ".pubignore",
-      "hash": "0xc7a19c11a2659694"
+      "hash": "0xf98b8c7b8dd1eec2"
     },
     {
       "path": "doc/de/guides/architecture-guide.md",
